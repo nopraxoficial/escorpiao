@@ -1,5 +1,18 @@
 [
   {
+    "id": "meninade7anosepicadaporescorpiaoenquantodormiaembadybassitt",
+    "titulo": "Menina de 7 anos é picada por escorpião enquanto dormia em Bady Bassitt - Votunews",
+    "descricao": "Menina de 7 anos é picada por escorpião enquanto dormia em Bady Bassitt  Votunews",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMmZod0pzVG9QYTlMTHU3WjRyOHJiR0pBU0JSakRvdmluV0J0MldtSFBTSW04RWkzSzY5VzJUYi03RkhlendmVzZwLUFWa3BvZE9xT0Q5cFVEWTJCdzlscjRJcXdTbF8yZ0V0bm1tTENpT201WmhENW5jTzhWQm03YkQxWkZ6bVJqenJyNV9LMnNic2hmV0loNnd1WEN3dXhDY3c?oc=5",
+    "data": "29/11/2026",
+    "tipo": "alerta",
+    "gravidade": "moderada",
+    "fonte": "Google News",
+    "estado": "SP",
+    "cidade": "Bady Bassitt",
+    "termo_busca": "soro antiescorpiônico"
+  },
+  {
     "id": "meninade7anosepicadaporescorpiaoenquantodormianointeriordesp",
     "titulo": "Menina de 7 anos é picada por escorpião enquanto dormia no interior de SP - G1",
     "descricao": "Menina de 7 anos é picada por escorpião enquanto dormia no interior de SP  G1",
@@ -24,6 +37,19 @@
     "estado": "SP",
     "cidade": "Campinas",
     "termo_busca": "animais peçonhentos escorpião"
+  },
+  {
+    "id": "meninade7anosepicadaporescorpiaoenquantodormianaregiao",
+    "titulo": "Menina de 7 anos é picada por escorpião enquanto dormia na região - RP10",
+    "descricao": "Menina de 7 anos é picada por escorpião enquanto dormia na região  RP10",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMkNyYXJwSWx3QzhOdFlJUHE5TEgyV1hzT2RMYjZQRVo4RTJwV1d4aEkzRFNKR0xCZFBrdThBWVVXak9VNHRocGxINGNYRjJxLU8wUDZNMDhBVjFqRXlISnNGRzRkTnR4QTVlZURwQUVmYWhpemdfVkNWcEFRVTc2OUZQTmlzZVFkQmFlUGRib3A3cU5LTjZiMUxWajNfOTg?oc=5",
+    "data": "28/11/2026",
+    "tipo": "alerta",
+    "gravidade": "moderada",
+    "fonte": "Google News",
+    "estado": "Não identificado",
+    "cidade": "Não identificada",
+    "termo_busca": "soro antiescorpiônico"
   },
   {
     "id": "casosdepicadadeescorpiaosobemmaisde24emmariliaeacendemalerta",
@@ -193,6 +219,19 @@
     "estado": "MS",
     "cidade": "Aquidauana",
     "termo_busca": "animais peçonhentos escorpião"
+  },
+  {
+    "id": "prefeituradeporciunculareforcaorientacoesdeprevencaoaacidentescomescorpioes",
+    "titulo": "Prefeitura de Porciúncula reforça orientações de prevenção a acidentes com escorpiões - Prensa Mercosur",
+    "descricao": "Prefeitura de Porciúncula reforça orientações de prevenção a acidentes com escorpiões  Prensa Mercosur",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMUlZb2lFRFFBV21fQzdBYlNMdy1Zb1lBWkl6T3JBVzlKYTZBOTNnNmRwcVdoRVI5UDUyMU5zMk12aC02UGZLbDktQ2lvLVpoSlZacWlaYkFBR0Z5cF8tOW5RdEMwVDRaZE1XMlNNZVZYdHBQbHR1X3FmSkZzbWhJdXRfTUR2MHphd2x1SkF0b2N1MVhyUkJNNXg1a1U4Q1F4NUhWemktek5fVWVkVVc3S3Ywb244Rm9DVzVtZVpjckxoZw?oc=5",
+    "data": "25/11/2026",
+    "tipo": "alerta",
+    "gravidade": "moderada",
+    "fonte": "Google News",
+    "estado": "RJ",
+    "cidade": "Porciuncula",
+    "termo_busca": "prefeitura escorpião"
   },
   {
     "id": "dicasessenciaisparaquemmoraemcasaecorreoriscodeacidentescomescorpioesnosproximosdias",
@@ -12985,6 +13024,19 @@
     "estado": "Não identificado",
     "cidade": "Não identificada",
     "termo_busca": "escorpião Brasil"
+  },
+  {
+    "id": "vigilanciasanitariaencontra140escorpioesembatalhaodapoliciamilitarnazonasul",
+    "titulo": "Vigilância Sanitária encontra 140 escorpiões em batalhão da Polícia Militar na Zona Sul - G1",
+    "descricao": "Vigilância Sanitária encontra 140 escorpiões em batalhão da Polícia Militar na Zona Sul  G1",
+    "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPQzA0ZUVwUlpKUDQ4SVhyXzZybnlqWVJ4WTJMRzBBREEzWDRmMkxxZmRuM09EdFVlRnU2cExqNnozVnVsOHdNOVJrR2h4a0JaaWFRNjdMOU5odTFLTXdlQ0o5SFFzS2paXzktMjhZYkl0RHBnTmxXX2szV0RXN3VrM2N1QjhZMnY0b0h3R2lVeU5SRDg3am9nbWFjQW10SjZ2UW51OVJVbzZSNndfR1d5cGg4aTV4VFJSUmdaRG5xVG1KdFdRcWpuRnJMZzhyYmJDaEFmNTlQOERkbHFGU05MU2FIQlRUaWR3cnlCVDFsb1Vib1BnQjRNbW92VlRBU0pQZS1wMHVzaURlYjjSAZoCQVVfeXFMUFBVSUZYdlduV3kweVY0NnlBcF93ckU1Ym5GOTlpQnF6cFRtdHZVXzhmc3R5QmRITVcwLW9DS3FSVHVaSHFyRzdqZ3JFVXc1YWgtVDcxemg4RzdGN2FRQTBuUUVfQXR1VGozWE9fLUNzT2NFZ01ZdFN5eU45a2kwVG5ZaGpDVVlieEU0SnNkMnd6Nk85Z3NiRm5FZ0V3SnJUbkFRcTJyZndCaFpiYlh5eURGOW9SNEFsaTlvdjM3V09PWTRlaVh4bUNuSjdlbm9pRGZNS0xGYW8zOWtBbkN5ZnRyMzAzTEFNOFd2VDJtc3pxVy0tVW1TamJPdTRtUnE4WHZGY0FFcm5DcXBrQ3JSZ0lhSWstdTc1OWN3?oc=5",
+    "data": "11/06/2026",
+    "tipo": "alerta",
+    "gravidade": "leve",
+    "fonte": "Google News",
+    "estado": "Não identificado",
+    "cidade": "Não identificada",
+    "termo_busca": "vigilância escorpião"
   },
   {
     "id": "cuiabaregistraquedanosacidentescomanimaispeconhentosem2026escorpioeslideramocorrencias",
