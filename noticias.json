@@ -13,6 +13,19 @@
     "termo_busca": "escorpião amarelo"
   },
   {
+    "id": "combateaosescorpioes",
+    "titulo": "Combate aos escorpiões - Prefeitura de Aracaju",
+    "descricao": "Combate aos escorpiões  Prefeitura de Aracaju",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aVy1nZUdhSVRtYnRpNVNPZVgyOG11V3JrY2hCVWh1dzJqOE5LVkZCcklwNngxVmt3TFBJUWpjMmhyRHgtZUFVaGpfUTAxS0M2R2h1Y1B1cDVGcGVWZENJYnowSlhoejlmdHlJRE9Calpubjg3Qmc?oc=5",
+    "data": "16/12/2026",
+    "tipo": "alerta",
+    "gravidade": "leve",
+    "fonte": "Google News",
+    "estado": "SE",
+    "cidade": "Aracaju",
+    "termo_busca": "escorpiões prefeitura municipal"
+  },
+  {
     "id": "mulherepicadaporescorpiaonacozinhaeencontraoutrosquatroemcasa",
     "titulo": "Mulher é picada por escorpião na cozinha e encontra outros quatro em casa - Dhoje Interior",
     "descricao": "Mulher é picada por escorpião na cozinha e encontra outros quatro em casa  Dhoje Interior",
