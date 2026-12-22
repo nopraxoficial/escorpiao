@@ -1,5 +1,31 @@
 [
   {
+    "id": "iunaregistraacapturadeate80escorpioesem202612nosultimos50dias",
+    "titulo": "Iúna registra a captura de até 80 escorpiões em 2026, 12 nos últimos 50 dias - A Notícia do Caparaó",
+    "descricao": "Iúna registra a captura de até 80 escorpiões em 2026, 12 nos últimos 50 dias  A Notícia do Caparaó",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUlZ5d2JGYmY2cTY4cXNKaWt1X1dNUU1rYlpwbm05a2xlNnN0dE5sZEdid1pJSGl1VmM5Z19IMG1Ja3Nyek56M1d3dzdCZEJ4ZXdpWFBnYnJ4SFQ2MUl3aGFHZFZIVkxaWW85bThXNnNTZWdua0ZFVXJrQ3I0dUpIZEd6SWU4NDg?oc=5",
+    "data": "22/12/2026",
+    "tipo": "alerta",
+    "gravidade": "leve",
+    "fonte": "Google News",
+    "estado": "MG",
+    "cidade": "Caparao",
+    "termo_busca": "escorpião amarelo"
+  },
+  {
+    "id": "aposfilhaserpicadamoradorcobraacaocontraescorpioesemamericana",
+    "titulo": "Após filha ser picada, morador cobra ação contra escorpiões em Americana - O Liberal",
+    "descricao": "Após filha ser picada, morador cobra ação contra escorpiões em Americana  O Liberal",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZDM3WWFuc21fbHFwZURocDc5UGgtVDFFenR2Y3ExdXFna0RVa3YtSlFRUEpWdUp3ck1oN0lkSlZQc2JQdkdYVWxYRFMyZFlUc2VxekZOWWRzYXhXZG1qcW5jU3JsWndDRnIxTjg1OC1zY3hMaU5XRmoxZUd5NVppRzhVbS1PZW0wM0hHMG1zOHA4Yk5WU1dRdjdEdkpKU1JFZHlsc2ZsZGFiRkVwNV9iU1pn?oc=5",
+    "data": "22/12/2026",
+    "tipo": "alerta",
+    "gravidade": "moderada",
+    "fonte": "Google News",
+    "estado": "SP",
+    "cidade": "Americana",
+    "termo_busca": "soro antiescorpiônico"
+  },
+  {
     "id": "veraoacendealertaparaanimaispeconhentospicadasdeescorpiaoliderammortesnopais",
     "titulo": "Verão acende alerta para animais peçonhentos; picadas de escorpião lideram mortes no país - G1",
     "descricao": "Verão acende alerta para animais peçonhentos; picadas de escorpião lideram mortes no país  G1",
@@ -1519,6 +1545,19 @@
     "estado": "SP",
     "cidade": "Botucatu",
     "termo_busca": "vigilância escorpião"
+  },
+  {
+    "id": "atendimentorapidoetratamentoimediatosaoessenciaisparasalvarmeninode3anospicadoporescorpiao",
+    "titulo": "Atendimento rápido e tratamento imediato são essenciais para salvar menino de 3 anos picado por escorpião - egnews.com.br",
+    "descricao": "Atendimento rápido e tratamento imediato são essenciais para salvar menino de 3 anos picado por escorpião  egnews.com.br",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUEdNV1VvZE9zaUN5cGQ3MVdFUjlqWTBicXctdjR2N3paczRycGlEOTJmTjFZcTc1dm9fN1N2ZWhIUV82TEdQcy1XQW9lSlZBZzRNZTFEWFFuUmlIOGVoTVl4Z2g0LTJnUTlzUFF4ckJGZ3dTZGIycDI3VjBRZ0ItZEpCeGZvSV9XUUpELW1NMUF2Zmp6TG0ybXNNakNVd28tREM2bnotUmRncFBtY2FhS3RxNlVidw?oc=5",
+    "data": "19/11/2026",
+    "tipo": "alerta",
+    "gravidade": "moderada",
+    "fonte": "Google News",
+    "estado": "Não identificado",
+    "cidade": "Não identificada",
+    "termo_busca": "soro antiescorpiônico"
   },
   {
     "id": "aracatubaenviamaisde1100escorpioesaoinstitutobutantanparaproducaodesoroantiescorpionico",
