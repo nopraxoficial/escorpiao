@@ -78,6 +78,19 @@
     "termo_busca": "criança escorpião"
   },
   {
+    "id": "criancade3anosficaemestadogravissimoapospicadadeescorpiaoemtreslagoas",
+    "titulo": "Criança de 3 anos fica em estado gravíssimo após picada de escorpião em Três Lagoas - Rádio Caçula",
+    "descricao": "Criança de 3 anos fica em estado gravíssimo após picada de escorpião em Três Lagoas  Rádio Caçula",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOd2VnUTNGU0lJVUtub2pINnVTMTBvY044TWNwV2xScEhzTm9WVXQ5TDNSNmlZSnlzZWZjeVZEVHV0WmNxWUZ1WWRPaHhtbkx3TS12a1pjVkZfdXBqNGphaEE1S0ZOYkdySDRYQ0NIeDFRNFZVaHRIamk1dGpjUE9lSTBTVS0xMGJpTVota1BhNDU1SVQ2ZUNSOHI2S2ZhRjZHSG5vd2tzaGVtZkhoVmZUdk9TdU1Hdw?oc=5",
+    "data": "26/12/2026",
+    "tipo": "alerta",
+    "gravidade": "moderada",
+    "fonte": "Google News",
+    "estado": "MS",
+    "cidade": "Tres Lagoas",
+    "termo_busca": "picada escorpião"
+  },
+  {
     "id": "escorpiaodentrodecasanoveraooscuidadoscomralosentulhoefrestasqueajudamaevitaroaparecimento",
     "titulo": "Escorpião dentro de casa no verão: os cuidados com ralos, entulho e frestas que ajudam a evitar o aparecimento - O Antagonista",
     "descricao": "Escorpião dentro de casa no verão: os cuidados com ralos, entulho e frestas que ajudam a evitar o aparecimento  O Antagonista",
@@ -128,6 +141,19 @@
     "estado": "Não identificado",
     "cidade": "Não identificada",
     "termo_busca": "escorpião Brasil"
+  },
+  {
+    "id": "moradoresencontrammaisde50escorpioesemcondominiodesantabarbara",
+    "titulo": "Moradores encontram mais de 50 escorpiões em condomínio de Santa Bárbara - Portal Atualidade",
+    "descricao": "Moradores encontram mais de 50 escorpiões em condomínio de Santa Bárbara  Portal Atualidade",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTTlZdW5CalpSVExaZmVLeVNDVlVNa0FEQkVJeDd6SlVZeHZlYUNkSjlsWXNJeHNLSEE3NlhzMzFZU1ZGWjZ2a0tWRS01SmlZNEVJdE1LYVVxd2pxZkJQWmtrNEFGVFU1QTY5MXRwZU04NWozbDlpVzVTUEo4TnQ1Tk5qRVpwc3FtdU5hMlpSaHp3VGdXaGpXNHo1Z2ljVHk4OW9VQVQtbklzaXlhVjZFRExHejU?oc=5",
+    "data": "24/12/2026",
+    "tipo": "alerta",
+    "gravidade": "leve",
+    "fonte": "Google News",
+    "estado": "MG",
+    "cidade": "Santa Barbara",
+    "termo_busca": "infestação de escorpiões"
   },
   {
     "id": "idosaepicadaporescorpiaoenquantolimpavacasaemcapinzal",
